@@ -7,11 +7,6 @@ New and renewed tracks for SSX Tricky. Fresh Tracks is a mod for [OpenTricky](ht
 ## What it adds
 
 **Torres**, a new 4.6 km venue next to Garibaldi in the venue list, set in Torres del Paine:
-- Turquoise lakes, dark granite, a lenga forest, a glacier and ice floes, with the three towers on the horizon
-- Separate race and showoff versions, open from the start
-- Glass boards that mark shortcuts, rails and trick lines
-- 36 snowflakes in showoff, placed where only a full jump reaches them
-- Its own announcer lines and music selection
 
 ![Torres: a jump above the lakes, with the three towers on the horizon](images/torres-1-towers.jpg)
 
